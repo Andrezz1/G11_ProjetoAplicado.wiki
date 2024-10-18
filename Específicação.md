@@ -20,7 +20,7 @@ Os utilizadores principais deste projeto são:
 * Melhoria Geral
     - A organização e eficiência da loja aumentará significativamente, com menos tempo gasto em tarefas administrativas e mais foco na ajuda direta aos beneficiários.
 
-# Stakeholders 
+# Partes interessadas
 
 * Gestores da loja;
 * Voluntarios;
@@ -28,7 +28,7 @@ Os utilizadores principais deste projeto são:
 * Camara Municipal;
 * Doadores e parceiros;
 
-# Nao stakeholders
+# Partes não interessadas
 
 * Beneficiários;
 * Público Geral;
