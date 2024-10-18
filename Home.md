@@ -1,4 +1,4 @@
 # Loja Social São Lázaro e São João do Souto
 
 # Visão Geral do projeto
-O projeto visa melhorar a eficiência e a organização, mantendo o foco no apoio direto às pessoas facilitando a operação da loja social e maximizando a sua capacidade de resposta.
+O projeto visa desenvolver uma plataforma para a Loja Social São Lázaro e São João do Souto, facilitando assim a gestão dos beneficiários, voluntários e a distribuição de bens.
