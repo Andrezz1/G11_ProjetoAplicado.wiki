@@ -22,11 +22,13 @@ Os utilizadores principais deste projeto são:
 
 # Partes interessadas
 
-* Gestores da loja;
-* Voluntarios;
-* Junta de freguesia;
-* Camara Municipal;
-* Doadores e parceiros;
+* **Gestores da loja:** Estes são os principais utilizadores da plataforma. São responsáveis pela gestão das operações diárias;
+
+* **Voluntarios:** Estes são outro grupo de utilizadores diretos da plataforma que ajudam nas operações da loja; 
+
+* **Junta de freguesia:** Entidade que requer relatórios sobre a nacionalidade e o número de visitas, contribui também financeiramente para as despesas da loja.
+
+* **Doadores e parceiros:**: Empresas que colaboram com a loja social(exemplo:. Ultriplo)
 
 # Partes não interessadas
 
