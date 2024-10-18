@@ -4,47 +4,31 @@ O cliente deste projeto é a loja social São Lázaro e São João do Souto, est
 # Quem são os utilizadores
 Os utilizadores principais deste projeto são:
 
-* Voluntários;
-* Gestores da Loja;
-* Beneficiários.???(estes vao ter acesso ou vai ser algo apenas para gestao do projeto?)
+* Gestores da Loja: estes poderão gerir os registos de visitas, distribuição de bens, gestão de voluntários e muito mais;
+* Voluntários: estes poderão registar-se para turnos, consultar as tarefas que lhes foram atruibuídas e auxiliar os gestores com as operações da loja;
 
 # Melhorias no dia a dia
 * Voluntários:
-    - Simplificar as presenças;
-    - Melhoria da comunicação;
-    - ??
+    - Os voluntários podem consultar os turnos disponíveis e registar-se diretamente na plataforma, o que torna o processo de inscrição mais simples;
+    - Os voluntários poderão ver as tarefas que lhes foram atribuídas, permitindo-lhes saber exatamente o que fazer quando chegarem;
 
 * Gestores da Loja
-    - Aumento da eficiência no registo dos beneficiarios e pedidos;
-    - Facilitará os "relatorios", por exemplo, o das nacionalidades para entregar a camara;
-    - Triagem mais organizada;
-    - Melhoria na coordenação de voluntários;
+    - Os gestores poderão controlar de forma organizada todas as visitas e bens distribuídos, permitindo assim uma visão clara das operações, evitando também a duplicação de registos e erros manuais;
+    - Os gestores poderão gerar relatórios automaticamente, com dados precisos facilitando o envio de informações (tal como, nacionalidade e o numero de visitas) para, por exemplo, a junta de freguesia;
+    - Os gestores terão acesso a uma agenda, permitindo-lhes atribuir tarefas e ver quem está disponível para voluntariar-se em dias e horários específicos. Isto irá melhorar a coordenação, evitando falhas de comunicação e garantindo que todas as tarefas tenham voluntários designados;
 
-* Beneficiarios
-    - Mais rapidez no atendimento;
-    - Facilitação da devolução de bens?????;
-    - ??
-
-* Outro ponto será um melhor acesso as informaçoes da loja numa especie de feed.
-
-Resumo caso nao queiram por topicos e queiram algo mais direto:
-    - Eficiencia operacional:
-    - Melhor gestão de tempo;
-    - Facilidade de comunicação;
-    - Sustentabilidade.
-    - nao sei mais???(mais ideias ou e suficiente?)
-
+* Melhoria Geral
+    - A organização e eficiência da loja aumentará significativamente, com menos tempo gasto em tarefas administrativas e mais foco na ajuda direta aos beneficiários.
 
 # Stakeholders 
+
 * Gestores da loja;
 * Voluntarios;
-* Beneficiarios;
 * Junta de freguesia;
 * Camara Municipal;
 * Doadores e parceiros;
 
 # Nao stakeholders
 
-Eu sei la??? 
-
-O restante do publico????
+* Beneficiários;
+* Público Geral;
