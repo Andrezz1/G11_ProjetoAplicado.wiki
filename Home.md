@@ -9,5 +9,12 @@ O projeto foca-se em desenvolver uma plataforma pela qual é possível guardar a
 # Objetivos do Projeto
 O projeto tem como objetivo aumentar a eficiência da loja social. Para tal iremos pôr em prática formas mais fáceis e mais organizadas de guardar informação, de forma a reduzir erros manuais e a dependência em papel. Além disso, também temos como um dos nossos objetivos principais trazer atenção para a loja, a partir de uma página web, a qual servirá para atrair não só mais clientes, mas também voluntários. 
 
+# Âmbito do Projeto
+O projeto terá o seguintes propósitos e funcionalidades:
+    * A aplicação permitirá aos gestores da loja registar e armazenar informações sobre os beneficiários, incluindo as informações pessoais do mesmo e o número de visitas.
+    * A plataforma incluirá uma agenda para facilitar a gestão e atribuição de tarefas aos voluntários, a aplicação terá a opção de alterar o idioma para garantir que os voluntários que não falem português acedam e usem a plataforma sem problemas.
+    * Será desenvolvida uma página web para divulgarar a loja.
+    * A aplicação será desenvolvidade para ser usada tanto em dispositivos móveis como me computadores, permitindo flexibilidade de acesso.
+
 
 
