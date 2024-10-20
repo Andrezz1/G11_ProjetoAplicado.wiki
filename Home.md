@@ -15,9 +15,9 @@ O projeto terá o seguintes propósitos e funcionalidades:
 
 * A plataforma incluirá uma agenda para facilitar a gestão e atribuição de tarefas aos voluntários, a aplicação terá a opção de alterar o idioma para garantir que os voluntários que não falem português acedam e usem a plataforma sem problemas.
 
-* Será desenvolvida uma página web para divulgarar a loja.
+* Será desenvolvida uma página web para divulgar a loja.
 
-* A aplicação será desenvolvidade para ser usada tanto em dispositivos móveis como me computadores, permitindo flexibilidade de acesso.
+* A aplicação será desenvolvida para ser usada tanto em dispositivos móveis como em computadores, permitindo flexibilidade de acesso.
 
 
 
