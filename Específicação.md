@@ -1,11 +1,11 @@
 # Quem é o cliente
-O cliente deste projeto é a loja social São Lázaro e São João do Souto, esta é uma instituição que apoia pessoas necessitadas, oferencendo bens materiais como roupas, brinquedos e material escolar.
+O cliente deste projeto é a loja social São Lázaro e São João do Souto, esta é uma instituição que apoia pessoas necessitadas, oferecendo bens materiais como roupas, brinquedos e material escolar.
 
 # Quem são os utilizadores
 Os utilizadores principais deste projeto são:
 
 * Gestores da Loja: estes poderão gerir os registos de visitas, distribuição de bens, gestão de voluntários e muito mais;
-* Voluntários: estes poderão registar-se para turnos, consultar as tarefas que lhes foram atruibuídas e auxiliar os gestores com as operações da loja;
+* Voluntários: estes poderão registar-se para turnos, consultar as tarefas que lhes foram atrubuídas e auxiliar os gestores com as operações da loja;
 
 # Melhorias no dia a dia
 * Voluntários:
