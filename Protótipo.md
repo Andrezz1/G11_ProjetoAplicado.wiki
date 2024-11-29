@@ -3,11 +3,11 @@
 # Website
 
 ## Home e Foot Page
-Este protótipo apresenta uma página web. No topo existe um "header" que inclui um espaço para o logotipo à esquerda e um menu de navegação à direita. Na parte central da páginaexiste uma área grande identificada como "Feed", esta é destinada para o conteúdo principal, tal como, publicações ou atualizações sobre a loja.
+Este protótipo apresenta uma página web. No topo existe um "header" que inclui um espaço para o logotipo à esquerda e um menu de navegação à direita. Na parte central da página existe uma área grande identificada como "Feed", esta é destinada para o conteúdo principal, tal como, publicações ou atualizações sobre a loja.
 
 Na segunda imagem (colocar numero da fig. no relatorio) existem duas secções principais. A primeira é uma área designada "Parceiros", onde serão exibidos os logotipos e as informaçoes das entidades colaboradoras. Logo abaixo, encontra-se a foot-page/rodapé que será destinada a informações úteis aos utilizadores.
 
-Na versão mobile, o menu de navegação aparecerá quando o "hamburguer" for pressionado.
+Na versão mobile, o menu de navegação aparecerá quando o "hambúrguer" for pressionado.
 ### Versão PC
 ![Home Page](https://github.com/user-attachments/assets/f8821d8d-95d9-4574-a590-cf4c7fac74ba)
 
@@ -31,7 +31,7 @@ Este protótipo apresenta uma página de login. No centro existe uma área desti
 # Dashboard
 Este protótipo apresenta um dashboard organizado em duas áreas. À esquerda existe uma barra vertical onde estarão representadas diferentes funcionalidades. Na área central existe uma área chamada "Visão Geral", esta é composta por vários blocos que representam acessos diretos ás principais funcionalidades, e permitem, como o nome indica, ao utilizador ter uma visão geral do projeto.
 
-Na versão mobile a área com o nome "Ícones das Funcionalidades" aparecerá quando o "hamburguer" for pressionado. 
+Na versão mobile a área com o nome "Ícones das Funcionalidades" aparecerá quando o "hambúrguer" for pressionado. 
 
 ### Versão PC
 ![Dashboard Page](https://github.com/user-attachments/assets/56e9d7b7-8cc0-44ab-846c-eeca15e1b9a0)
